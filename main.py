@@ -91,11 +91,19 @@ if __name__ == "__main__":
     uvicorn.run(app, host="0.0.0.0", port=port)
 
 # uvicorn main:app --reload
-# Using docker to make the project run globally
+# Using docker to containerized and make the project run globally
 # docker build -t fortis-predictor . (use this to build the docker image )
 # docker run --name fortis-score-predictor -d -p 8000:8000 fortis-predictor (Use the to create the docker container and attach it to the image)
 # docker run -p 8000:8000 fortis-predictor (To run the container)
 
-# using git
+# using git to push projects on github
 # git init
 # git add .
+# git config --global user.email "akerelee484@gmail.com"
+# git config --global user.name "AcebotHEF"
+# git commit -m "Initial commit"
+# git branch -M main
+# git remote add origin https://github.com/AcebotHEF/Loan_prediction.git
+# git push -u origin main
+
+# docker run --name fortis-loan-predictor -d -p 8000:8000 loan-predictor
